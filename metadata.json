@@ -1,0 +1,6 @@
+{
+  "name": "PhotoStudio",
+  "description": "A precision browser-based photo editor with live color grading, film presets, interactive cropping, histogram, text, drawing, studio frames, and high-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

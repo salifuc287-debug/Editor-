@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Viewfinder corner brackets (centered inside adaptive safe zone) -->
+    <path
+        android:pathData="M34,42 L34,36 Q34,34 36,34 L42,34 M66,34 L72,34 Q74,34 74,36 L74,42 M74,66 L74,72 Q74,74 72,74 L66,74 M42,74 L36,74 Q34,74 34,72 L34,66"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F4F4F5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Outer amber lens ring -->
+    <path
+        android:pathData="M54,39 A15,15 0 1,1 53.99,39 Z"
+        android:strokeWidth="3.6"
+        android:strokeColor="#F2B705" />
+    <!-- Inner amber lens iris -->
+    <path
+        android:pathData="M54,47 A7,7 0 1,1 53.99,47 Z"
+        android:fillColor="#F2B705" />
+</vector>

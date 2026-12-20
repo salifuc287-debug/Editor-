@@ -1,0 +1,10 @@
+{
+  "appId": "com.photostudio.app",
+  "appName": "PhotoStudio",
+  "webDir": "dist",
+  "backgroundColor": "#0C0C0D",
+  "android": {
+    "backgroundColor": "#0C0C0D",
+    "allowMixedContent": false
+  }
+}
